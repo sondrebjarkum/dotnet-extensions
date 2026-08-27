@@ -1,0 +1,24 @@
+#csp-root {
+  .jrow {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 3fr;
+
+    .left,
+    .cell {
+      min-width: 100px;
+      width: fit-content;
+    }
+
+    .linkButton {
+
+      color: blue;
+
+      &::after {
+        content: "⚙";
+        display: inline;
+        font-size: 10px;
+        margin-left: 4px;
+      }
+    }
+  }
+}
